@@ -1,0 +1,883 @@
+{
+  "siteText": {
+    "announcement": "☁️ Miễn phí gói hộp quà & thiệp viết tay mọi đơn hàng • Nhập mã SOFTIES10 giảm ngay 10% • Freeship đơn từ 699.000₫ 🌸",
+    "logoMain": "softies.soul",
+    "logoSub": "gentle cotton atelier",
+    "values": [
+      {
+        "icon": "☁️",
+        "title": "100% Cotton Mềm Mại",
+        "desc": "Dịu nhẹ trên làn da nhạy cảm nhất"
+      },
+      {
+        "icon": "✨",
+        "title": "Phòng Mặc Thử Ảo",
+        "desc": "Ướm thử từng bộ ngay tại sản phẩm"
+      },
+      {
+        "icon": "📍",
+        "title": "Định Vị Giao Nhanh",
+        "desc": "Tự động ghim bản đồ & giao 2–4 giờ"
+      },
+      {
+        "icon": "🎁",
+        "title": "Hộp Quà Chữa Lành",
+        "desc": "Miễn phí gói quà & thiệp viết tay"
+      }
+    ],
+    "homeProductsScript": "Dành riêng cho những tâm hồn dịu dàng",
+    "homeProductsTitle": "Sản Phẩm Mới Nhất",
+    "homeProductsSubtitle": "Từng bộ pijama được may đo cẩn thận từ sợi bông tự nhiên. Di chuột vào sản phẩm để Mặc Thử Ảo hoặc thêm nhanh vào giỏ hàng.",
+    "homeCollectionsScript": "Mỗi bộ sưu tập là một trạng thái cảm xúc",
+    "homeCollectionsTitle": "Khám Phá Các Bộ Sưu Tập",
+    "homeCollectionsSubtitle": "Chạm vào từng bộ sưu tập để bước vào không gian màu sắc, chất vải và câu chuyện riêng.",
+    "soulScript": "Linh hồn của softies.soul",
+    "soulTitle": "Những Miếng Vải Mềm Nuôi Dưỡng Linh Hồn Bạn",
+    "soulBody": "Chúng mình tin rằng những linh hồn mềm mại xứng đáng được bao bọc bởi những điều dịu dàng nhất. Mỗi thiết kế của softies.soul bắt đầu từ việc chạm tay chọn từng thước vải Cotton hữu cơ, lắng nghe độ thoáng của từng đường dệt và chăm chút từng đường viền piping — để ngay khoảnh khắc bạn khoác lên mình, mọi áp lực bên ngoài khẽ tan biến.",
+    "soulQuote": "“Một mảnh vải mềm không thể thay đổi cả thế giới, nhưng có thể ôm ấp và nuôi dưỡng lại linh hồn mệt nhoài của bạn mỗi tối.”",
+    "soulMainImg": "assets/web/instagram/editorial-giftbox.jpg",
+    "soulSmallImg": "assets/web/instagram/editorial-palette.jpg",
+    "storyScript": "Câu chuyện của softies.soul",
+    "storyTitle": "“Những linh hồn mềm mại, được nuôi dưỡng từ từng miếng vải      dịu êm”",
+    "storyIntro": "Giữa nhịp sống hối hả ngoài kia, đôi khi tất cả những gì tâm hồn chúng ta cần chỉ là được trở về nhà, thay một bộ đồ cotton thật mềm, thả lỏng đôi vai và hít một hơi thật sâu. softies.soul ra đời với niềm tin rằng: trang phục mặc ở nhà không chỉ để che chở cơ thể, mà là cái ôm dịu dàng vỗ về cảm xúc mỗi ngày.",
+    "storyHeroImg": "assets/web/instagram/editorial-rack.jpg",
+    "footerBio": "Những linh hồn mềm mại giống như từng mảnh vải cotton dịu nhẹ — tạo nên những bộ đồ nâng niu giấc ngủ và nuôi dưỡng tâm hồn bạn mỗi ngày."
+  },
+  "brand": {
+    "name": "softies.soul",
+    "displayName": "Softies",
+    "tagline": "Softness for your soul • Homewear & Sleepwear",
+    "atelierAddress": "Pop-up tại Lầu 1, 122 Huỳnh Văn Bánh, Quận Phú Nhuận, TP. Hồ Chí Minh",
+    "atelierCoords": {
+      "lat": 10.7931,
+      "lng": 106.6789
+    },
+    "hotline": "0908 424 889",
+    "email": "hello@softiessoul.vn",
+    "instagram": "https://www.instagram.com/softies.soul/",
+    "facebook": "https://www.facebook.com/1198703196665478",
+    "threads": "https://www.threads.com/@softies.soul",
+    "logoImage": "assets/web/instagram/avatar-profile.jpg",
+    "freeShipThreshold": 699000,
+    "baseShipFee": 30000
+  },
+  "heroSlides": [
+    {
+      "id": "slide-signature",
+      "title": "Signature Pastel Pyjamas — Buttercup, Blueberry & Rosie",
+      "ctaHash": "#collection/signature-pyjamas",
+      "panels": [
+        {
+          "src": "assets/web/instagram/editorial-trio.jpg",
+          "pos": "center 25%"
+        },
+        {
+          "src": "assets/web/instagram/blueberry-1.jpg",
+          "pos": "center center"
+        },
+        {
+          "src": "assets/web/product/1796359755638_510565178490664082_510565178490664082_e570d5596445622e7183b03c337b3401.jpg",
+          "pos": "center 15%"
+        }
+      ]
+    },
+    {
+      "id": "slide-dresses",
+      "title": "Soft Cotton & Muslin Dresses — Dove, Daisy & Lumière",
+      "ctaHash": "#collection/soft-dresses",
+      "panels": [
+        {
+          "src": "assets/web/instagram/dove-2-muse.jpg",
+          "pos": "center 20%"
+        },
+        {
+          "src": "assets/web/instagram/daisy-1.jpg",
+          "pos": "center 18%"
+        },
+        {
+          "src": "assets/web/instagram/lumiere-1.jpg",
+          "pos": "center 18%"
+        }
+      ]
+    },
+    {
+      "id": "slide-homewear",
+      "title": "Pastel Homewear & Gift Boxes — Skye, Bloom & Mori",
+      "ctaHash": "#collection/pastel-homewear",
+      "panels": [
+        {
+          "src": "assets/web/instagram/editorial-palette.jpg",
+          "pos": "center center"
+        },
+        {
+          "src": "assets/web/instagram/skye-2-muse.jpg",
+          "pos": "center 18%"
+        },
+        {
+          "src": "assets/web/instagram/editorial-giftbox.jpg",
+          "pos": "center center"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "slug": "signature-pyjamas",
+      "name": "Signature Pyjamas",
+      "viName": "Pijama Cotton Nguyên Bản",
+      "season": "Best-Seller Line",
+      "tagline": "Buttercup, Blueberry Stripe, Rosie & Lilac — những thớ vải cotton mềm mại ôm ấp giấc ngủ",
+      "story": "Bộ sưu tập Pijama trứ danh của Softies: từ sắc xanh phấn sọc hồng của Blueberry Stripe, vàng bơ viền xanh của Buttercup, kẻ sọc dịu ngọt của Rosie đến tím lavender 40S của Lilac. Chất liệu 100% Cotton thoáng mát, may đo tỉ mỉ cho những buổi sáng chậm rãi tại nhà.",
+      "palette": [
+        "#B5D8F6",
+        "#F8D4E2",
+        "#FFF1BA",
+        "#E6D2F0"
+      ],
+      "fabricHighlight": "100% Cotton Thô Hàn, Cotton Lụa & Cotton Thô 40S",
+      "coverImage": "assets/web/instagram/blueberry-1.jpg",
+      "coverPosition": "center center",
+      "bannerImage": "assets/web/instagram/editorial-trio.jpg",
+      "themeBg": "linear-gradient(135deg, #E8F4FD 0%, #FFFFFF 55%, #FDF0F5 100%)",
+      "bentoSize": "tall"
+    },
+    {
+      "slug": "pastel-homewear",
+      "name": "Pastel Homewear",
+      "viName": "Đồ Mặc Nhà Dịu Nhẹ",
+      "season": "New Arrivals",
+      "tagline": "Skye Set, Bloom Set & Mori Pyjama — họa tiết bèo nhún, hoa nhí và sắc xanh dịu mắt",
+      "story": "Những thiết kế homewear mang hơi thở của khu vườn sớm mai: cổ bèo baby blue sọc vàng của Skye Set, xô Muslin 2 lớp hoa nhí viền ren của Bloom Set, và sắc xanh matcha viền hồng phấn mềm rủ của Mori Pyjama.",
+      "palette": [
+        "#D7EEFC",
+        "#FBE4EC",
+        "#D6ECC8",
+        "#FFFFFF"
+      ],
+      "fabricHighlight": "Xô Muslin 2 lớp & Cotton pha mềm ít nhăn",
+      "coverImage": "assets/web/instagram/bloom-1.jpg",
+      "coverPosition": "center 30%",
+      "bannerImage": "assets/web/instagram/skye-1.jpg",
+      "themeBg": "linear-gradient(135deg, #FCEAF1 0%, #FFFFFF 55%, #EBF5FD 100%)",
+      "bentoSize": "wide"
+    },
+    {
+      "slug": "soft-dresses",
+      "name": "Soft Dresses",
+      "viName": "Váy Cotton Thêu & Xô Muslin",
+      "season": "Softies in the Wild",
+      "tagline": "Dove Dress, Daisy Set, Lumière Mini, Mellow & Mabel — nhẹ bẫng giữa hoa cỏ và mộng mơ",
+      "story": "“Somewhere between flowers and daydreams.” Những chiếc váy hai dây cotton thêu 2 lớp lót xô mềm và váy ngủ xô Muslin bay bổng, để bạn vừa mặc thư thái ở nhà vừa diện đi cà phê cuối tuần thật thơ.",
+      "palette": [
+        "#FFFFFF",
+        "#FDF7EC",
+        "#FBE4EC",
+        "#DFF0FC"
+      ],
+      "fabricHighlight": "Cotton Thêu 100% lót xô mềm & Xô Muslin 2 lớp",
+      "coverImage": "assets/web/instagram/dove-2-muse.jpg",
+      "coverPosition": "center 18%",
+      "bannerImage": "assets/web/instagram/dove-1.jpg",
+      "themeBg": "linear-gradient(135deg, #FFFDF7 0%, #FFFFFF 50%, #F0F8FF 100%)",
+      "bentoSize": "square"
+    },
+    {
+      "slug": "cozy-holiday",
+      "name": "Cozy & Gift Edit",
+      "viName": "Hộp Quà & Mùa Se Lạnh",
+      "season": "Ready for Cozy Nights",
+      "tagline": "Ginger Pyjama cào bông ấm áp & Hộp quà thắt ruy băng xanh – hồng từ Softies.Soul",
+      "story": "Mùa của những bộ pyjama thô cào bông mềm ấm và những hộp quà thắt nơ ruy băng pastel xanh – hồng gửi gắm lời chúc dịu dàng đến người bạn thương.",
+      "palette": [
+        "#FCE8F0",
+        "#DFF0FC",
+        "#B62D43",
+        "#DCE9DF"
+      ],
+      "fabricHighlight": "Thô Cào Bông 100% Cotton & Hộp quà ruy băng Softies",
+      "coverImage": "assets/web/instagram/editorial-giftbox.jpg",
+      "coverPosition": "center center",
+      "bannerImage": "assets/web/instagram/editorial-xmas-flatlay.jpg",
+      "themeBg": "linear-gradient(135deg, #FDEEF4 0%, #FFFFFF 55%, #EAF5FE 100%)",
+      "bentoSize": "square"
+    }
+  ],
+  "products": [
+    {
+      "id": "blueberry-stripe-pyjama",
+      "name": "Blueberry Stripe Pyjama",
+      "viSubtitle": "Pijama Cotton Lụa Sọc Xanh Phấn & Hồng Nhạt",
+      "collection": "signature-pyjamas",
+      "category": "Pijama dài tay",
+      "price": 590000,
+      "originalPrice": 660000,
+      "badge": "Mới Về",
+      "rating": 5,
+      "reviewCount": 42,
+      "soulNote": "A lovely mix of powder blue, soft pink and delicate stripes. Made for slow mornings and cozy little moments at home.",
+      "fabric": "Cotton lụa (100% cotton) mịn mát",
+      "softness": 99,
+      "breathability": 98,
+      "fitType": "2 Size (S/M & M/L)",
+      "colors": [
+        {
+          "name": "Sọc Xanh Phấn – Hồng",
+          "hex": "#C7DFF8",
+          "piping": "#B52B49",
+          "tryOnTint": "sky-stripe"
+        },
+        {
+          "name": "Xanh Baby Blue",
+          "hex": "#D8EEFC",
+          "piping": "#F4C1D4",
+          "tryOnTint": "sky-blue"
+        }
+      ],
+      "sizes": [
+        "Size 1 (S/M)",
+        "Size 2 (M/L)"
+      ],
+      "imagePosition": "center center",
+      "images": [
+        "assets/web/instagram/blueberry-1.jpg",
+        "assets/web/instagram/editorial-trio.jpg",
+        "assets/web/instagram/editorial-palette.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "sky-blue",
+      "tryOnGarmentType": "long-set",
+      "details": [
+        "Chất liệu cotton lụa 100% cotton mềm mịn, mát dịu ngay khi chạm da",
+        "Phối sọc xanh powder blue, trắng sữa và hồng phấn đặc trưng cùng viền piping nổi bật",
+        "Có 2 size thoải mái lựa chọn theo vóc dáng",
+        "Thắt nơ ruy băng nhung & gói hộp quà Softies.Soul chu đáo"
+      ],
+      "reviews": [
+        {
+          "author": "Hải Yến (TP.HCM)",
+          "rating": 5,
+          "date": "02/12/2026",
+          "comment": "Màu sọc xanh phấn phối hồng ngoài đời xinh xỉu luôn! Vải cotton lụa mặc mát rượi."
+        }
+      ]
+    },
+    {
+      "id": "buttercup-set",
+      "name": "Buttercup Set",
+      "viSubtitle": "Bộ Pijama Vàng Bơ Viền Xanh Pastel (Có size Nam/Couple)",
+      "collection": "signature-pyjamas",
+      "category": "Pijama dài tay",
+      "price": 590000,
+      "originalPrice": 680000,
+      "badge": "Best Seller",
+      "rating": 5,
+      "reviewCount": 125,
+      "soulNote": "Butter yellow, somewhere in a pretty garden — nhẹ bẫng, tươi sáng và dịu êm cho những buổi sáng chậm rãi.",
+      "fabric": "Cotton thô Hàn (100% cotton), thoáng mát",
+      "softness": 98,
+      "breathability": 97,
+      "fitType": "Freesize & Size lớn cho Nam",
+      "colors": [
+        {
+          "name": "Vàng Bơ Viền Xanh",
+          "hex": "#FDF0B8",
+          "piping": "#A7D3F5",
+          "tryOnTint": "none"
+        }
+      ],
+      "sizes": [
+        "Freesize Nữ",
+        "Size Lớn (Nam/Oversize)"
+      ],
+      "imagePosition": "center 15%",
+      "images": [
+        "assets/web/product/1796359755638_510565178490664082_510565178490664082_e570d5596445622e7183b03c337b3401.jpg",
+        "assets/web/instagram/buttercup-2.jpg",
+        "assets/web/product/1796359755668_510565178490664082_510565178490664082_9c703db09ee8370432545b3556cda6ed.jpg",
+        "assets/web/product/1796359755655_510565178490664082_510565178490664082_5382920e5597b77eb9d7df1de1450bff.jpg",
+        "assets/web/product/1796359755602_510565178490664082_510565178490664082_6f1911668371fcaa1656f0e3a9366e04.jpg",
+        "assets/web/instagram/buttercup-1.jpg",
+        "assets/web/instagram/buttercup-3-men.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "none",
+      "tryOnGarmentType": "long-set",
+      "details": [
+        "Chất liệu cotton thô Hàn 100% cotton thấm hút và thoáng khí tuyệt vời",
+        "Thiết kế cổ vest thanh lịch, viền xanh baby blue chạy dọc cổ, tay và gấu quần",
+        "Đã có thêm phiên bản size lớn dành cho nam để mặc đồ đôi cực dễ thương",
+        "Cúc bọc vải thủ công đồng bộ màu xanh pastel"
+      ],
+      "reviews": [
+        {
+          "author": "Minh Thư (Phú Nhuận)",
+          "rating": 5,
+          "date": "25/11/2026",
+          "comment": "Mình ghé pop-up 122 Huỳnh Văn Bánh thử xong chốt liền 2 bộ Buttercup mặc đôi với người yêu, vải mát lắm!"
+        },
+        {
+          "author": "Khánh Linh (Hà Nội)",
+          "rating": 5,
+          "date": "14/11/2026",
+          "comment": "Vải mềm mịn, đóng gói thắt nơ ruy băng xinh như hộp quà sinh nhật vậy."
+        }
+      ]
+    },
+    {
+      "id": "rosie-pyjama",
+      "name": "Rosie Pyjama",
+      "viSubtitle": "Bộ Pijama Sọc Hồng Dâu Viền Cherry (Quần Đùi / Quần Dài)",
+      "collection": "signature-pyjamas",
+      "category": "Bộ quần đùi",
+      "price": 540000,
+      "originalPrice": 620000,
+      "badge": "Yêu Thích",
+      "rating": 5,
+      "reviewCount": 96,
+      "soulNote": "A little stripe, a lot of comfort — dành cho những sáng cuối tuần pha trà, ăn bánh sừng bò và tự thưởng sự thảnh thơi.",
+      "fabric": "Cotton thô mềm (100% cotton)",
+      "softness": 98,
+      "breathability": 98,
+      "fitType": "Freesize thoải mái",
+      "colors": [
+        {
+          "name": "Trắng Sọc Hồng Dâu",
+          "hex": "#FFF4F6",
+          "piping": "#C9384D",
+          "tryOnTint": "none"
+        }
+      ],
+      "sizes": [
+        "Freesize (Quần đùi)",
+        "Freesize (Quần dài)"
+      ],
+      "imagePosition": "center 15%",
+      "images": [
+        "assets/web/product/1796359942730_510565178490664082_510565178490664082_4d23e4bfca68e1efcfe4707c4faa5ec3.jpg",
+        "assets/web/product/1796359942694_510565178490664082_510565178490664082_59992ea11f709b3f3d755960a4bd794e.jpg",
+        "assets/web/instagram/rosie-2-muse.jpg",
+        "assets/web/product/1796359942748_510565178490664082_510565178490664082_1b20a40ae0e8b71a7358de9a9d2ddaa1.jpg",
+        "assets/web/product/1796359942762_510565178490664082_510565178490664082_1b94d35d7c17151566b6821ee55171dc.jpg",
+        "assets/web/product/1796359942775_510565178490664082_510565178490664082_e6e23331d44f2a2ee2e23e83579f8913.jpg",
+        "assets/web/instagram/rosie-1.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "none",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Chất cotton thô mềm dệt sọc mảnh hồng dâu, thoáng mát suốt bốn mùa",
+        "Viền piping đỏ rượu & cúc bọc vải tạo điểm nhấn cổ điển ngọt ngào",
+        "Có cả bản quần đùi năng động và bản quần dài thanh lịch",
+        "Phom rộng rãi tự do, mặc ngủ hay đi staycation đều rất xinh"
+      ],
+      "reviews": [
+        {
+          "author": "Ngọc Hân (Đà Nẵng)",
+          "rating": 5,
+          "date": "19/11/2026",
+          "comment": "Mặc Rosie lên hình siêu cưng, vải mềm mà không bị nhàu nhiều đâu nha."
+        }
+      ]
+    },
+    {
+      "id": "lilac-pyjama",
+      "name": "Lilac Pyjama",
+      "viSubtitle": "Bộ Pijama Cotton Thô 40S Tím Lavender Viền Berry",
+      "collection": "signature-pyjamas",
+      "category": "Pijama dài tay",
+      "price": 610000,
+      "originalPrice": 690000,
+      "badge": "Pinned",
+      "rating": 5,
+      "reviewCount": 84,
+      "soulNote": "In our lavender era — sắc tím hồng pastel dịu nhẹ ôm lấy cơ thể sau một ngày dài mệt nhoài.",
+      "fabric": "Cotton thô 40S (100% cotton)",
+      "softness": 99,
+      "breathability": 96,
+      "fitType": "Freesize Oversize",
+      "colors": [
+        {
+          "name": "Tím Lavender Viền Đỏ",
+          "hex": "#E8D2F0",
+          "piping": "#9A253F",
+          "tryOnTint": "lilac"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 20%",
+      "images": [
+        "assets/web/product/1796471967404_510565178490664082_510565178490664082_0bb219cc7f8501a8768a3c88938f1463.jpg",
+        "assets/web/product/1796471967465_510565178490664082_510565178490664082_c1d3142048ec17ff1fc2e6d3f9a8cc3f.jpg",
+        "assets/web/product/1796471967416_510565178490664082_510565178490664082_afc0fe5ba71044e36a0cdc89aebb7ad3.jpg",
+        "assets/web/product/1796471967386_510565178490664082_510565178490664082_2c5734edbe4d5f55c706fb572ac9d5a5.jpg",
+        "assets/web/product/1796471967456_510565178490664082_510565178490664082_eb2d6a89db1450c777f86978fcadf9c0.jpg",
+        "assets/web/instagram/lilac-1.jpg",
+        "assets/web/instagram/lilac-2.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "lilac",
+      "tryOnGarmentType": "long-set",
+      "details": [
+        "Vải Cotton thô 40S (100% cotton) mềm rủ tự nhiên, càng giặt càng êm",
+        "Tông tím lavender sáng da kết hợp viền piping berry & nút bọc vải",
+        "Phom Freesize rộng rãi, quần ống suông có dây rút điều chỉnh thoải mái"
+      ],
+      "reviews": [
+        {
+          "author": "Thảo Vy (TP.HCM)",
+          "rating": 5,
+          "date": "28/11/2026",
+          "comment": "Màu tím pastel nịnh da lắm luôn, mặc rộng rãi mà lên dáng vẫn siêu gọn."
+        }
+      ]
+    },
+    {
+      "id": "skye-set",
+      "name": "Skye Set",
+      "viSubtitle": "Bộ Mặc Nhà Sọc Xanh Bầu Trời Cổ Bèo Nhún",
+      "collection": "pastel-homewear",
+      "category": "Đồ mặc nhà",
+      "price": 560000,
+      "originalPrice": 630000,
+      "badge": "Xinh Xắn",
+      "rating": 5,
+      "reviewCount": 58,
+      "soulNote": "Sọc xanh bầu trời pha vàng nắng cùng cổ sen bèo nhún tinh khôi — mang cả bầu trời trong trẻo vào căn phòng nhỏ của bạn.",
+      "fabric": "Cotton pha polyester mềm nhẹ, ít nhăn",
+      "softness": 97,
+      "breathability": 96,
+      "fitType": "Freesize (Quần dài / Quần short)",
+      "colors": [
+        {
+          "name": "Sọc Xanh Trời – Vàng Nhạt",
+          "hex": "#CEE6FA",
+          "piping": "#F9E69B",
+          "tryOnTint": "sky-stripe"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 18%",
+      "images": [
+        "assets/web/instagram/skye-2-muse.jpg",
+        "assets/web/instagram/skye-1.jpg",
+        "assets/web/instagram/skye-3.jpg",
+        "assets/web/instagram/skye-4.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "sky-stripe",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Thiết kế cổ sen phối bèo nhún, tay lỡ bo nhẹ và gấu quần nhún bèo tiểu thư",
+        "Chất cotton pha poly thoáng nhẹ, giữ phom đẹp và gần như không cần ủi",
+        "Cúc bọc vải xanh pastel đồng bộ từng chi tiết nhỏ"
+      ],
+      "reviews": [
+        {
+          "author": "Bảo Trâm (TP.HCM)",
+          "rating": 5,
+          "date": "01/12/2026",
+          "comment": "Nhìn ảnh là mê cái cổ bèo liền, nhận hàng còn xinh hơn hình nữa á!"
+        }
+      ]
+    },
+    {
+      "id": "bloom-set",
+      "name": "Bloom Set",
+      "viSubtitle": "Bộ Xô Muslin 2 Lớp Hoa Nhí Cổ Ren Nơ Buộc",
+      "collection": "pastel-homewear",
+      "category": "Đồ mặc nhà",
+      "price": 550000,
+      "originalPrice": 620000,
+      "badge": "Mới Nhất",
+      "rating": 5,
+      "reviewCount": 47,
+      "soulNote": "Như cánh hoa nở khẽ trong nắng sớm — chất xô Muslin 2 lớp nhẹ bẫng, viền ren cotton mềm mịn nâng niu làn da.",
+      "fabric": "Xô Muslin 2 lớp thoáng mềm",
+      "softness": 100,
+      "breathability": 99,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Hồng Kem Hoa Nhí",
+          "hex": "#FCE8EE",
+          "piping": "#FFFFFF",
+          "tryOnTint": "petal-pink"
+        },
+        {
+          "name": "Xanh Periwinkle Hoa Nhí",
+          "hex": "#C6D4F0",
+          "piping": "#FFFFFF",
+          "tryOnTint": "sky-blue"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 25%",
+      "images": [
+        "assets/web/instagram/bloom-1.jpg",
+        "assets/web/instagram/bloom-2.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "petal-pink",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Chất vải xô Muslin 2 lớp siêu mềm, càng giặt càng tơi xốp dịu nhẹ",
+        "Áo cổ chữ V viền ren móc cotton kết hợp dây nơ buộc ngực nữ tính",
+        "Hai phối màu Hồng Kem Hoa Nhí và Xanh Hoa Nhí ngọt ngào"
+      ],
+      "reviews": [
+        {
+          "author": "Phương Linh (Q.3)",
+          "rating": 5,
+          "date": "05/12/2026",
+          "comment": "Xô Muslin 2 lớp mặc nhẹ tênh như mây luôn, viền ren mềm không hề bị ngứa."
+        }
+      ]
+    },
+    {
+      "id": "mori-pyjama",
+      "name": "Mori Pyjama Set",
+      "viSubtitle": "Bộ Pijama Xanh Khu Vườn Viền Hồng Phấn Bèo Gấu",
+      "collection": "pastel-homewear",
+      "category": "Pijama dài tay",
+      "price": 580000,
+      "originalPrice": 650000,
+      "badge": "Garden Edit",
+      "rating": 4.9,
+      "reviewCount": 51,
+      "soulNote": "A little green, a little sweetness, a lot of comfort. Like a little garden 🌿",
+      "fabric": "Cotton pha poly mềm rủ, ít nhăn",
+      "softness": 98,
+      "breathability": 96,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Xanh Matcha Viền Hồng",
+          "hex": "#D6ECC8",
+          "piping": "#F4C5D6",
+          "tryOnTint": "mint"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 25%",
+      "images": [
+        "assets/web/instagram/mori-1.jpg",
+        "assets/web/instagram/mori-3.jpg",
+        "assets/web/instagram/mori-2.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "mint",
+      "tryOnGarmentType": "long-set",
+      "details": [
+        "Tông xanh lá non dịu mắt kết hợp đường viền piping hồng pastel siêu ngọt",
+        "Điểm nhấn gấu quần bèo nhún mềm mại, tạo nét tiểu thư khi mặc ở nhà",
+        "Phom Freesize rộng rãi, chất vải mềm nhẹ thoáng mát"
+      ],
+      "reviews": [
+        {
+          "author": "An Nhiên (Đà Lạt)",
+          "rating": 5,
+          "date": "01/12/2026",
+          "comment": "Màu xanh matcha viền hồng lạ mà dịu mắt kinh khủng, bèo gấu quần cưng xỉu."
+        }
+      ]
+    },
+    {
+      "id": "dove-dress",
+      "name": "Dove Dress",
+      "viSubtitle": "Váy Hai Dây Cotton Thêu Hoa 2 Lớp Lót Xô Mềm",
+      "collection": "soft-dresses",
+      "category": "Váy mặc nhà & dạo phố",
+      "price": 560000,
+      "originalPrice": 640000,
+      "badge": "Signature Dress",
+      "rating": 5,
+      "reviewCount": 79,
+      "soulNote": "Somewhere between flowers and daydreams — delicate, effortless, and made to be loved.",
+      "fabric": "Cotton thêu 100%, may 2 lớp, lớp lót chất xô mềm",
+      "softness": 99,
+      "breathability": 99,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Trắng Kem Thêu Hoa",
+          "hex": "#FCF9F2",
+          "piping": "#E7DFD2",
+          "tryOnTint": "cloud-white"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 18%",
+      "images": [
+        "assets/web/instagram/dove-2-muse.jpg",
+        "assets/web/instagram/dove-4-coffee.jpg",
+        "assets/web/instagram/dove-3-detail.jpg",
+        "assets/web/instagram/dove-1.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "cloud-white",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Vải cotton thêu hoa nổi tinh xảo, chân váy lượn sóng mềm mại",
+        "May 2 lớp kín đáo với lớp lót vải xô cotton mềm mát tuyệt đối",
+        "Dây rút điều chỉnh ngực xinh xắn — mặc ở nhà hay đi hẹn cà phê đều nổi bật"
+      ],
+      "reviews": [
+        {
+          "author": "Quỳnh Như (TP.HCM)",
+          "rating": 5,
+          "date": "15/11/2026",
+          "comment": "Chi tiết thêu đẹp mê ly luôn, may 2 lớp dày dặn mà vẫn mát nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "daisy-set",
+      "name": "Daisy Set",
+      "viSubtitle": "Set Váy Cotton Thêu Hoa Cúc Lót Xô Mềm",
+      "collection": "soft-dresses",
+      "category": "Váy mặc nhà & dạo phố",
+      "price": 570000,
+      "originalPrice": 650000,
+      "badge": "Dreamy",
+      "rating": 5,
+      "reviewCount": 61,
+      "soulNote": "A little wild, a little dreamy. Just the way we like it. 🤍 Softies in the wild.",
+      "fabric": "Cotton thêu (100% cotton), lớp lót chất xô mềm",
+      "softness": 99,
+      "breathability": 98,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Trắng Hoa Cúc Thêu",
+          "hex": "#FFFFFF",
+          "piping": "#DCEEFB",
+          "tryOnTint": "cloud-white"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 18%",
+      "images": [
+        "assets/web/instagram/daisy-1.jpg",
+        "assets/web/instagram/daisy-2-wild.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "cloud-white",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Thiết kế 2 tầng xòe bồng bềnh từ cotton thêu đục lỗ hoa cúc 100%",
+        "Phối khuy bọc vải & dây thắt nơ ngực duyên dáng",
+        "Lớp lót xô cotton êm dịu, thoải mái vận động suốt ngày dài"
+      ],
+      "reviews": [
+        {
+          "author": "Mai Anh (Hà Nội)",
+          "rating": 5,
+          "date": "18/11/2026",
+          "comment": "Váy xòe 2 tầng mặc đi du lịch Đà Lạt chụp hình cháy máy luôn á!"
+        }
+      ]
+    },
+    {
+      "id": "lumiere-dress",
+      "name": "Lumière Mini Dress",
+      "viSubtitle": "Váy Ngủ & Dạo Phố Trắng Sữa Tay Cánh Tiên",
+      "collection": "soft-dresses",
+      "category": "Váy mặc nhà & dạo phố",
+      "price": 530000,
+      "originalPrice": 590000,
+      "badge": "53+ Yêu Thích",
+      "rating": 5,
+      "reviewCount": 53,
+      "soulNote": "One dress, one lovely day — tinh khôi, nhẹ nhàng như ánh nắng ban mai chạm khẽ trên bậc cửa.",
+      "fabric": "100% Cotton trắng mềm mại, thoáng nhẹ",
+      "softness": 99,
+      "breathability": 99,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Trắng Tinh Khôi",
+          "hex": "#FFFFFF",
+          "piping": "#FBE4EC",
+          "tryOnTint": "cloud-white"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 15%",
+      "images": [
+        "assets/web/instagram/lumiere-1.jpg",
+        "assets/web/instagram/dress-editorial-1.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-roise.jpg",
+      "tryOnTint": "cloud-white",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Phom váy babydoll thoáng nhẹ, tay viền bèo nhỏ nữ tính",
+        "Tông trắng sữa trong veo dễ phối cùng tất trắng hoặc cardigan pastel",
+        "Lý tưởng cho những ngày thư giãn ở nhà hay dạo cà phê sáng"
+      ],
+      "reviews": [
+        {
+          "author": "Thanh Trúc (TP.HCM)",
+          "rating": 5,
+          "date": "12/11/2026",
+          "comment": "Nhẹ tênh và dễ thương vô cùng, mặc lên nhìn dịu dàng hẳn ra."
+        }
+      ]
+    },
+    {
+      "id": "mellow-mabel-dress",
+      "name": "Mellow & Mabel Muslin Dress",
+      "viSubtitle": "Váy Ngủ Xô Muslin 2 Lớp Vàng Kem Nơ Tay",
+      "collection": "soft-dresses",
+      "category": "Váy mặc nhà & dạo phố",
+      "price": 520000,
+      "originalPrice": 590000,
+      "badge": "Pre-Order",
+      "rating": 4.9,
+      "reviewCount": 44,
+      "soulNote": "A little moment of softness — vải xô Muslin 2 lớp bồng bềnh cùng nơ buộc tay mềm mại cho giấc ngủ thật sâu.",
+      "fabric": "Xô Muslin 2 lớp (100% cotton)",
+      "softness": 100,
+      "breathability": 100,
+      "fitType": "Freesize",
+      "colors": [
+        {
+          "name": "Vàng Kem Muslin",
+          "hex": "#FCF3CE",
+          "piping": "#FFFFFF",
+          "tryOnTint": "none"
+        },
+        {
+          "name": "Trắng Xô Ren",
+          "hex": "#FFFFFF",
+          "piping": "#DFF0FC",
+          "tryOnTint": "cloud-white"
+        }
+      ],
+      "sizes": [
+        "Freesize"
+      ],
+      "imagePosition": "center 18%",
+      "images": [
+        "assets/web/instagram/mellow-1.jpg",
+        "assets/web/instagram/mabel-1.jpg",
+        "assets/web/instagram/editorial-softness.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "none",
+      "tryOnGarmentType": "short-set",
+      "details": [
+        "Chất liệu xô Muslin 2 lớp 100% cotton siêu mềm thoáng, không gây bí nóng",
+        "Cổ vuông dịu dàng, tay bồng thắt nơ ruy băng mảnh & gấu váy nhún bèo",
+        "Freesize rộng rãi phù hợp cả mẹ bầu và các nàng thích sự tự do"
+      ],
+      "reviews": [
+        {
+          "author": "Lan Chi (Cần Thơ)",
+          "rating": 5,
+          "date": "20/11/2026",
+          "comment": "Vải xô mềm kinh khủng, mình mặc ngủ mỗi đêm luôn ấy."
+        }
+      ]
+    },
+    {
+      "id": "ginger-pyjama",
+      "name": "Ginger Pyjama (Holiday Edit)",
+      "viSubtitle": "Bộ Pijama Thô Cào Bông 100% Cotton Họa Tiết Bánh Gừng",
+      "collection": "cozy-holiday",
+      "category": "Pijama dài tay",
+      "price": 630000,
+      "originalPrice": 710000,
+      "badge": "Holiday Edit",
+      "rating": 5,
+      "reviewCount": 68,
+      "soulNote": "Dear Santa, this year I wish for cozy nights and pretty pajamas. 🎀 Một mùa lễ hội thật mềm mại cùng Softies.",
+      "fabric": "Thô cào bông (100% cotton) mềm ấm",
+      "softness": 100,
+      "breathability": 95,
+      "fitType": "2 Size (S/M & M/L)",
+      "colors": [
+        {
+          "name": "Sọc Xanh Bánh Gừng Viền Đỏ",
+          "hex": "#DCE7E0",
+          "piping": "#B8293D",
+          "tryOnTint": "mint"
+        },
+        {
+          "name": "Hộp Quà Softies Thắt Nơ",
+          "hex": "#FCE8F0",
+          "piping": "#B5DBF7",
+          "tryOnTint": "blush-pink"
+        }
+      ],
+      "sizes": [
+        "Size 1 (S/M)",
+        "Size 2 (M/L)"
+      ],
+      "imagePosition": "center center",
+      "images": [
+        "assets/web/instagram/ginger-1.jpg",
+        "assets/web/instagram/ginger-2.jpg",
+        "assets/web/instagram/editorial-xmas-flatlay.jpg",
+        "assets/web/instagram/editorial-giftbox.jpg",
+        "assets/web/instagram/rosie-3-xmas.jpg"
+      ],
+      "tryOnImage": "assets/tryon/tryon-buttercup.jpg",
+      "tryOnTint": "mint",
+      "tryOnGarmentType": "long-set",
+      "details": [
+        "Chất vải thô cào bông 100% cotton êm ái, giữ ấm dịu nhẹ cho những đêm se lạnh hoặc phòng điều hòa",
+        "Họa tiết bánh gừng nhỏ xinh trên nền sọc xanh cổ điển, viền piping đỏ nổi bật",
+        "Kèm hộp quà Softies.Soul thắt nơ ruy băng nhung & thiệp chúc viết tay miễn phí"
+      ],
+      "reviews": [
+        {
+          "author": "Gia Hân (TP.HCM)",
+          "rating": 5,
+          "date": "04/12/2026",
+          "comment": "Vải cào bông sờ thích cực kỳ luôn! Đặt làm quà tặng bạn thân mà nhìn hộp thắt nơ xỉu ngang."
+        }
+      ]
+    }
+  ],
+  "fabrics": [
+    {
+      "name": "Cotton Thô Hàn & Cotton Lụa 100%",
+      "viTag": "Mát lành như gió sớm",
+      "swatch": "linear-gradient(135deg, #DFF0FC 0%, #FFFFFF 100%)",
+      "border": "#B8DDF7",
+      "description": "Chất liệu chủ đạo trong Buttercup, Rosie và Blueberry Stripe — 100% cotton sợi mảnh thoáng khí, chạm vào mát dịu trên làn da nhạy cảm.",
+      "metrics": "Độ mềm 9.8/10 • 100% Cotton tự nhiên"
+    },
+    {
+      "name": "Cotton Thô 40S & Thô Cào Bông",
+      "viTag": "Ôm ấp đêm se lạnh",
+      "swatch": "linear-gradient(135deg, #FBE4EC 0%, #EFE2F8 100%)",
+      "border": "#F2C1D6",
+      "description": "Sử dụng cho dòng Lilac Pyjama và Ginger Holiday Edit — càng giặt càng mềm rủ tự nhiên, giữ ấm vừa đủ mà không hề gây bí.",
+      "metrics": "Độ mềm 9.9/10 • Dịu nhẹ không cần ủi"
+    },
+    {
+      "name": "Xô Muslin 2 Lớp & Cotton Thêu",
+      "viTag": "Nhẹ bẫng tựa làn mây",
+      "swatch": "linear-gradient(135deg, #FFFFFF 0%, #EAF5FE 50%, #FDF0F5 100%)",
+      "border": "#D5E7F7",
+      "description": "Linh hồn của Bloom Set, Dove Dress, Daisy Set, Mabel & Mellow Dress — hai lớp xô cotton tơi xốp thoáng mát tuyệt đối suốt ngày dài.",
+      "metrics": "Độ mềm 10/10 • An toàn da nhạy cảm"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>softies.soul — Những Linh Hồn Mềm Mại | Pastel Cotton Sleepwear & Loungewear</title>
+  <meta name="description" content="softies.soul — Thương hiệu pijama & đồ mặc nhà cotton mềm mại mang sắc xanh, trắng, hồng pastel, nuôi dưỡng linh hồn bạn mỗi ngày." />
+
+  <!-- Handwritten Script Fonts (Vietnamese) + Local SVN-Poppins loaded in css/styles.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Mali:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet Interactive Map (Auto Geolocation Delivery Pin) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Pastel Announcement Bar -->
+  <div class="announcement-bar" data-edit-path="siteText.announcement">
+    ☁️ Miễn phí gói hộp quà & thiệp viết tay mọi đơn hàng • Nhập mã SOFTIES10 giảm ngay 10% • Freeship đơn từ 699.000₫ 🌸
+  </div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">☰</button>
+        <nav>
+          <ul class="nav-links" id="main-nav">
+            <li><a href="#home" class="active">Trang chủ</a></li>
+            <li><a href="#shop">Cửa hàng</a></li>
+            <li><a href="#collections">Bộ sưu tập</a></li>
+            <li><a href="#story">Câu chuyện</a></li>
+            <li><a href="#tryon" id="nav-tryon-link">✨ Mặc thử</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <a href="#home" class="brand-logo" aria-label="softies.soul Trang chủ">
+        <span class="brand-logo-main" data-edit-path="siteText.logoMain">softies.soul</span>
+        <span class="brand-logo-sub" data-edit-path="siteText.logoSub">gentle cotton atelier</span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="open-mobile-preview-btn" title="Xem giao diện trên Điện thoại" aria-label="Chế độ xem điện thoại">
+          📱
+        </button>
+        <button type="button" class="icon-btn" id="header-edit-btn" title="Sửa nội dung trực tiếp (Lưu / Hoàn tác / Tiến tới)" aria-label="Sửa nội dung">
+          ✏️
+        </button>
+        <button type="button" class="icon-btn" id="open-search-btn" title="Tìm kiếm sản phẩm" aria-label="Tìm kiếm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="#shop" class="icon-btn" title="Danh sách yêu thích" aria-label="Yêu thích">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="icon-badge" id="wish-count-badge" style="display:none;">0</span>
+        </a>
+        <button type="button" class="icon-btn" id="open-cart-btn" title="Giỏ hàng" aria-label="Giỏ hàng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="icon-badge" id="cart-count-badge" style="display:none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Application Container -->
+  <main id="app-root"></main>
+
+  <!-- Soft Pastel Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="brand-logo" style="align-items:flex-start;margin-bottom:14px;">
+            <span class="brand-logo-main">softies.soul</span>
+            <span class="brand-logo-sub">gentle cotton atelier</span>
+          </a>
+          <p style="font-size:0.84rem;color:var(--ink-soft);line-height:1.8;max-width:320px;" data-edit-path="siteText.footerBio" data-edit-multiline="true">
+            Những linh hồn mềm mại giống như từng mảnh vải cotton dịu nhẹ — tạo nên những bộ đồ nâng niu giấc ngủ và nuôi dưỡng tâm hồn bạn mỗi ngày.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bộ Sưu Tập</h4>
+          <ul>
+            <li><a href="#collection/signature-pyjamas">Signature Pyjamas — Buttercup, Rosie, Blueberry</a></li>
+            <li><a href="#collection/pastel-homewear">Pastel Homewear — Skye, Bloom, Mori</a></li>
+            <li><a href="#collection/soft-dresses">Soft Dresses — Dove, Daisy, Lumière, Mellow</a></li>
+            <li><a href="#collection/cozy-holiday">Cozy & Gift Edit — Ginger & Hộp Quà</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Trải Nghiệm</h4>
+          <ul>
+            <li><a href="#shop">Tất cả sản phẩm (12 mẫu)</a></li>
+            <li><a href="#story">Câu chuyện thương hiệu</a></li>
+            <li><a href="#checkout">Định vị & Thanh toán</a></li>
+            <li><a href="https://www.instagram.com/softies.soul/" target="_blank" rel="noopener">Instagram @softies.soul</a></li>
+            <li><a href="https://www.facebook.com/1198703196665478" target="_blank" rel="noopener">Facebook Softies.soul</a></li>
+            <li><a href="https://www.threads.com/@softies.soul" target="_blank" rel="noopener">Threads @softies.soul</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pop-up & Liên Hệ</h4>
+          <ul>
+            <li>🌿 Softness for your soul</li>
+            <li>☁️ Homewear & Sleepwear • Online Store</li>
+            <li>📍 <span data-edit-path="brand.atelierAddress">Pop-up tại Lầu 1, 122 Huỳnh Văn Bánh, Quận Phú Nhuận, TP. Hồ Chí Minh</span></li>
+            <li>📞 Hotline: <span data-edit-path="brand.hotline">0908 424 889</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 softies.soul — Dệt bằng sự dịu dàng tại Việt Nam ☁️🌸</span>
+        <span>Thanh toán hỗ trợ: VietQR • MoMo • VNPay • Visa/Mastercard • COD</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Slide-out Shopping Cart Drawer
+       ====================================================================== -->
+  <div class="drawer-backdrop" id="cart-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Giỏ hàng mềm mại">
+    <div class="drawer-header">
+      <div>
+        <h3 style="font-size:1.1rem;font-weight:600;">Giỏ Hàng Mềm Mại</h3>
+        <div class="script-accent" style="font-size:1.15rem;color:var(--pink-600);">softies.soul</div>
+      </div>
+      <button type="button" class="modal-close" id="close-cart-btn" aria-label="Đóng giỏ hàng">✕</button>
+    </div>
+    <div class="freeship-bar" id="cart-freeship-bar"></div>
+    <div class="cart-items" id="cart-items-list"></div>
+    <div class="cart-footer" id="cart-footer"></div>
+  </aside>
+
+  <!-- ======================================================================
+       Virtual Try-On Studio Modal (Phòng Mặc Thử Ảo)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="tryon-backdrop">
+    <div class="tryon-modal" role="dialog" aria-modal="true" aria-label="Phòng Mặc Thử Ảo softies.soul">
+      <div class="modal-header">
+        <div class="modal-title">
+          <span style="font-size:1.4rem;">✨</span>
+          <div>
+            <h3>Phòng Mặc Thử Ảo — <span id="tryon-product-title">softies.soul</span></h3>
+            <div style="font-size:0.78rem;color:var(--ink-soft);" id="tryon-product-sub">Ướm thử trực tiếp lên ảnh của bạn hoặc dáng mẫu</div>
+          </div>
+        </div>
+        <button type="button" class="modal-close" id="tryon-close" aria-label="Đóng phòng mặc thử">✕</button>
+      </div>
+
+      <div class="tryon-body">
+        <!-- Left: Interactive Canvas Stage -->
+        <div class="tryon-stage-col">
+          <div class="tryon-source-tabs">
+            <input type="file" id="tryon-photo-input" accept="image/*" hidden />
+            <button type="button" class="btn btn-pastel-blue btn-sm" id="tryon-upload-btn">📷 Tải ảnh của bạn</button>
+            <button type="button" class="btn btn-pastel-pink btn-sm" id="tryon-webcam-btn">🎥 Chụp bằng Camera</button>
+            <button type="button" class="btn btn-white btn-sm" id="tryon-reset-btn">↺ Căn lại</button>
+            <button type="button" class="btn btn-white btn-sm" id="tryon-download-btn">⬇ Lưu ảnh</button>
+          </div>
+
+          <div class="tryon-canvas-frame">
+            <div class="tryon-hint-pill">✋ Kéo thả bộ đồ • Cuộn chuột để phóng to/thu nhỏ</div>
+            <canvas id="tryon-canvas" width="540" height="720"></canvas>
+
+            <div class="tryon-webcam-overlay" id="tryon-webcam-overlay">
+              <video id="tryon-webcam-video" autoplay playsinline></video>
+              <div class="tryon-webcam-controls">
+                <button type="button" class="btn btn-primary btn-sm" id="tryon-webcam-snap">📸 Chụp Ảnh Ngay</button>
+                <button type="button" class="btn btn-white btn-sm" id="tryon-webcam-cancel">Hủy</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Customization, Swatches, Wardrobe & AI Fit Advisor -->
+        <div class="tryon-controls-col">
+          <!-- Model Body Presets -->
+          <div class="control-card">
+            <div class="control-card-title">
+              <span>1. Chọn dáng mẫu thử nhanh</span>
+              <span style="font-size:0.72rem;color:var(--ink-muted);">Hoặc tải ảnh riêng</span>
+            </div>
+            <div class="model-presets">
+              <button type="button" class="model-preset-btn" data-model-preset="petite">Dáng mảnh<br/><small>1m58</small></button>
+              <button type="button" class="model-preset-btn active" data-model-preset="balanced">Cân đối<br/><small>1m63</small></button>
+              <button type="button" class="model-preset-btn" data-model-preset="tall">Dáng cao<br/><small>1m70</small></button>
+            </div>
+          </div>
+
+          <!-- Color Swatches & Quick Wardrobe -->
+          <div class="control-card">
+            <div class="control-card-title">
+              <span>2. Đổi màu vải & thử nhanh bộ khác</span>
+              <strong id="tryon-product-price" style="color:var(--pink-600);"></strong>
+            </div>
+            <div class="color-pills" id="tryon-color-swatches" style="margin-bottom:12px;"></div>
+            <div style="font-size:0.74rem;color:var(--ink-muted);margin-bottom:6px;">Tủ đồ softies.soul:</div>
+            <div class="wardrobe-strip" id="tryon-wardrobe-strip"></div>
+          </div>
+
+          <!-- Fine Adjustment Sliders -->
+          <div class="control-card">
+            <div class="control-card-title"><span>3. Căn chỉnh vừa vóc dáng</span></div>
+            <div class="slider-row">
+              <div class="slider-label"><span>Kích thước tổng thể</span><strong id="tryon-scale-val">78%</strong></div>
+              <input type="range" id="tryon-scale" min="45" max="135" value="78" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-label"><span>Độ rộng vai / phom áo</span><strong id="tryon-stretch-val">100%</strong></div>
+              <input type="range" id="tryon-stretch" min="75" max="130" value="100" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-label"><span>Góc nghiêng</span><strong id="tryon-rotate-val">0°</strong></div>
+              <input type="range" id="tryon-rotate" min="-20" max="20" value="0" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-label"><span>Độ hòa trộn ánh sáng</span><strong id="tryon-opacity-val">97%</strong></div>
+              <input type="range" id="tryon-opacity" min="60" max="100" value="97" />
+            </div>
+          </div>
+
+          <!-- Smart Size Recommender -->
+          <div class="control-card">
+            <div class="control-card-title"><span>4. Tư vấn size theo số đo của bạn</span></div>
+            <div class="fit-advisor-grid">
+              <div>
+                <label style="font-size:0.74rem;color:var(--ink-soft);">Chiều cao (cm)</label>
+                <input class="input-field" id="fit-height" type="number" min="140" max="185" value="162" style="padding:7px 10px;" />
+              </div>
+              <div>
+                <label style="font-size:0.74rem;color:var(--ink-soft);">Cân nặng (kg)</label>
+                <input class="input-field" id="fit-weight" type="number" min="36" max="90" value="51" style="padding:7px 10px;" />
+              </div>
+            </div>
+            <div style="margin-bottom:10px;">
+              <select class="input-field" id="fit-pref" style="padding:7px 10px;font-size:0.82rem;">
+                <option value="fitted">Thích mặc gọn gàng vừa vặn</option>
+                <option value="relaxed" selected>Thích mặc thoải mái chuẩn softies</option>
+                <option value="oversize">Thích mặc rộng oversize mềm rủ</option>
+              </select>
+            </div>
+            <div class="fit-result-box" id="fit-result-box"></div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-lg" id="tryon-add-cart-btn" style="width:100%;">
+            Thêm Size M Vào Giỏ Hàng
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Search Overlay Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="search-backdrop">
+    <div class="search-modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h3 style="font-size:1.05rem;">Tìm kiếm tại softies.soul</h3>
+        <button type="button" class="modal-close" id="close-search-btn">✕</button>
+      </div>
+      <input class="input-field" id="global-search-input" type="search" placeholder="Nhập tên bộ pijama, màu pastel, chất liệu cotton..." style="margin-bottom:14px;" />
+      <div id="search-results" style="max-height:360px;overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Mobile Device Preview Simulator Modal (Xem thử trên Điện thoại)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="mobile-preview-backdrop">
+    <div class="mobile-preview-shell" role="dialog" aria-modal="true" aria-label="Chế độ xem trên điện thoại">
+      <div class="mobile-preview-topbar">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <strong style="font-size:0.95rem;">📱 Chế Độ Xem Trên Điện Thoại</strong>
+          <div class="device-pills" id="device-preset-pills">
+            <button type="button" class="device-pill active" data-device-w="390" data-device-h="844">iPhone 15 (390px)</button>
+            <button type="button" class="device-pill" data-device-w="375" data-device-h="667">iPhone SE (375px)</button>
+            <button type="button" class="device-pill" data-device-w="430" data-device-h="932">Pro Max (430px)</button>
+            <button type="button" class="device-pill" data-device-w="768" data-device-h="1024">iPad Mini (768px)</button>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="btn btn-pastel-blue btn-sm" id="mobile-preview-rotate">↻ Xoay</button>
+          <button type="button" class="btn btn-white btn-sm" id="mobile-preview-reload">⟳ Tải lại</button>
+          <button type="button" class="modal-close" id="close-mobile-preview-btn" aria-label="Đóng xem điện thoại">✕</button>
+        </div>
+      </div>
+
+      <div class="mobile-preview-stage">
+        <div class="phone-bezel" id="phone-bezel">
+          <div class="phone-screen-wrap">
+            <div class="phone-status-bar" aria-hidden="true">
+              <span class="phone-time">9:41</span>
+              <span class="phone-dynamic-island"></span>
+              <span class="phone-signals">5G 100%</span>
+            </div>
+            <iframe id="mobile-preview-iframe" title="softies.soul Mobile Preview"></iframe>
+            <div class="phone-home-bar" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <aside class="mobile-lan-card">
+          <div class="script-accent" style="font-size:1.45rem;color:var(--pink-600);margin-bottom:4px;">Mở trực tiếp trên ĐT thật</div>
+          <p style="font-size:0.8rem;color:var(--ink-soft);margin-bottom:14px;">
+            Chỉ cần điện thoại bắt chung Wi-Fi với máy Mac này, bạn nhập link bên dưới vào Safari / Chrome trên điện thoại là xem được ngay:
+          </p>
+          <div class="lan-url-box">
+            <code id="mobile-lan-url">http://localhost:3030</code>
+            <button type="button" class="btn btn-pastel-pink btn-sm" id="copy-lan-url-btn">Sao chép</button>
+          </div>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px dashed var(--border-soft);font-size:0.78rem;color:var(--ink-soft);display:grid;gap:6px;">
+            <div>✦ Mọi thao tác bấm, vuốt, giỏ hàng &amp; mặc thử đều chạy thật ngay trong khung điện thoại.</div>
+            <div>✦ Khi bạn sửa nội dung và bấm <strong>Lưu</strong>, bản xem trên điện thoại cũng cập nhật ngay!</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

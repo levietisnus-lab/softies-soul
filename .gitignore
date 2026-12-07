@@ -1,0 +1,11 @@
+# macOS & Editor noise
+.DS_Store
+**/.DS_Store
+
+# Raw heavy unoptimized originals & archives (web-optimized copies live in assets/web/)
+/SVN-Poppins (18 fonts).zip
+/PRODUCT/
+/assets/instagram/
+/TEMPLATE/
+/content/site-content.backup.json
+*.tmp

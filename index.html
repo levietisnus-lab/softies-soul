@@ -15,7 +15,17 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
-  <link rel="stylesheet" href="css/styles.css?v=olive1" />
+  <link rel="stylesheet" href="css/styles.css?v=theme2" />
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var t = params.get('theme') || localStorage.getItem('softies_soul_theme_v1') || 'olive';
+        if (t !== 'olive' && t !== 'hunter') t = 'olive';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <!-- Top Pastel Announcement Bar -->
@@ -326,9 +336,33 @@
     </div>
   </div>
 
+  <!-- Floating Editorial Color Palette Switcher -->
+  <div class="theme-switcher" id="theme-switcher" role="group" aria-label="Chọn bảng màu giao diện">
+    <button
+      type="button"
+      class="theme-opt-btn active"
+      data-set-theme="olive"
+      aria-pressed="true"
+      title="Olive Green (#4D694E) & Beige Cream (#FFF3D5)"
+    >
+      <span class="theme-swatch-split theme-swatch-olive" aria-hidden="true"></span>
+      <span>Olive &amp; Beige</span>
+    </button>
+    <button
+      type="button"
+      class="theme-opt-btn"
+      data-set-theme="hunter"
+      aria-pressed="false"
+      title="Hunter Green (#355E3B) & Cream (#FFFDD0)"
+    >
+      <span class="theme-swatch-split theme-swatch-hunter" aria-hidden="true"></span>
+      <span>Hunter &amp; Cream</span>
+    </button>
+  </div>
+
   <!-- Toast Notifications -->
   <div class="toast-container" id="toast-container"></div>
 
-  <script type="module" src="js/app.js?v=olive1"></script>
+  <script type="module" src="js/app.js?v=theme2"></script>
 </body>
 </html>

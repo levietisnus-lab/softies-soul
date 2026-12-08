@@ -19,6 +19,7 @@ import { ImmersiveMotionEngine } from './motion.js';
 const STORAGE_CART = 'softies_soul_cart_v1';
 const STORAGE_WISHLIST = 'softies_soul_wishlist_v1';
 const STORAGE_ORDERS = 'softies_soul_orders_v1';
+const STORAGE_THEME = 'softies_soul_theme_v1';
 
 class SoftiesApp {
   constructor() {
@@ -115,7 +116,62 @@ class SoftiesApp {
     }, 3200);
   }
 
+  initThemeSwitcher() {
+    const valid = ['olive', 'hunter'];
+    let initial = document.documentElement.getAttribute('data-theme') || 'olive';
+    if (!valid.includes(initial)) initial = 'olive';
+    this.applyTheme(initial, false);
+
+    document.querySelectorAll('[data-set-theme]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const next = btn.dataset.setTheme;
+        if (!valid.includes(next)) return;
+        this.applyTheme(next, true);
+      });
+    });
+
+    // Keep theme synced across tabs / mobile preview iframe
+    window.addEventListener('storage', (e) => {
+      if (e.key === STORAGE_THEME && valid.includes(e.newValue)) {
+        this.applyTheme(e.newValue, false);
+      }
+    });
+  }
+
+  applyTheme(theme, notify = false) {
+    document.documentElement.setAttribute('data-theme', theme);
+    try {
+      localStorage.setItem(STORAGE_THEME, theme);
+    } catch {
+      // ignore storage restrictions
+    }
+
+    document.querySelectorAll('[data-set-theme]').forEach((btn) => {
+      const isActive = btn.dataset.setTheme === theme;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+    });
+
+    // Sync Mobile Preview iframe immediately if open
+    const iframe = document.getElementById('mobile-preview-iframe');
+    try {
+      iframe?.contentDocument?.documentElement?.setAttribute('data-theme', theme);
+    } catch {
+      // cross-origin ignore
+    }
+
+    if (notify) {
+      const label =
+        theme === 'hunter'
+          ? '🌿 Đã chuyển sang bảng màu Hunter Green (#355E3B) & Cream (#FFFDD0)'
+          : '🌿 Đã chuyển sang bảng màu Olive Green (#4D694E) & Beige Cream (#FFF3D5)';
+      this.showToast(label);
+    }
+  }
+
   bindGlobalUI() {
+    this.initThemeSwitcher();
+
     // Sticky header scroll effect
     window.addEventListener('scroll', () => {
       document.getElementById('site-header')?.classList.toggle('scrolled', window.scrollY > 18);

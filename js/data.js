@@ -117,7 +117,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/blueberry-1.jpg',
     coverPosition: 'center center',
     bannerImage: 'assets/web/instagram/editorial-trio.jpg?v=2',
-    themeBg: 'linear-gradient(135deg, #E8F4FD 0%, #FFFFFF 55%, #FDF0F5 100%)',
+    themeBg: 'linear-gradient(135deg, #031A0E 0%, #072917 55%, #041F13 100%)',
     bentoSize: 'tall',
   },
   {
@@ -133,7 +133,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/bloom-1.jpg?v=2',
     coverPosition: 'center 30%',
     bannerImage: 'assets/web/instagram/skye-1.jpg?v=2',
-    themeBg: 'linear-gradient(135deg, #FCEAF1 0%, #FFFFFF 55%, #EBF5FD 100%)',
+    themeBg: 'linear-gradient(135deg, #051F12 0%, #092B19 55%, #041C11 100%)',
     bentoSize: 'wide',
   },
   {
@@ -149,7 +149,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/dove-2-muse.jpg',
     coverPosition: 'center 18%',
     bannerImage: 'assets/web/instagram/dove-1.jpg',
-    themeBg: 'linear-gradient(135deg, #FFFDF7 0%, #FFFFFF 50%, #F0F8FF 100%)',
+    themeBg: 'linear-gradient(135deg, #041E10 0%, #082A18 50%, #03190E 100%)',
     bentoSize: 'square',
   },
   {
@@ -165,7 +165,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/editorial-giftbox.jpg',
     coverPosition: 'center center',
     bannerImage: 'assets/web/instagram/editorial-xmas-flatlay.jpg',
-    themeBg: 'linear-gradient(135deg, #FDEEF4 0%, #FFFFFF 55%, #EAF5FE 100%)',
+    themeBg: 'linear-gradient(135deg, #051D11 0%, #0A2918 55%, #03180D 100%)',
     bentoSize: 'square',
   },
 ];

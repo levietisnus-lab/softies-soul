@@ -1154,7 +1154,7 @@ class SoftiesApp {
             <p class="section-subtitle">Chọn bộ đồ mềm mại nhất để ôm ấp linh hồn bạn đêm nay.</p>
           </div>
 
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:28px;padding:16px 20px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--border-soft);">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:28px;padding:16px 20px;background:var(--surface);border-radius:var(--radius-md);border:1px solid var(--border-soft);">
             <div style="display:flex;flex-wrap:wrap;gap:8px;">
               ${categories
                 .map(
@@ -1447,7 +1447,7 @@ class SoftiesApp {
               </button>
 
               <!-- Fabric & Craftsmanship Details -->
-              <div style="padding:20px;background:var(--white);border-radius:var(--radius-md);border:1px solid var(--border-soft);margin-bottom:22px;">
+              <div style="padding:20px;background:var(--surface);border-radius:var(--radius-md);border:1px solid var(--border-soft);margin-bottom:22px;">
                 <h3 style="font-size:0.96rem;margin-bottom:4px;">Chất liệu & Đường may tinh tế</h3>
                 <div style="font-size:0.82rem;color:var(--blue-600);font-weight:600;margin-bottom:10px;">☁ <span data-edit-path="products.${pIdx}.fabric">${p.fabric}</span></div>
                 <ul class="pdp-detail-list">
@@ -1462,7 +1462,7 @@ class SoftiesApp {
                   ${p.reviews
                     .map(
                       (r) => `
-                    <div style="background:var(--white);padding:14px;border-radius:14px;border:1px solid rgba(247,199,218,0.45);">
+                    <div style="background:var(--surface);padding:14px;border-radius:14px;border:1px solid rgba(247,199,218,0.28);">
                       <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px;">
                         <strong>${r.author}</strong>
                         <span style="color:var(--pink-500);">${'★'.repeat(r.rating)} <span style="color:var(--ink-muted);">${r.date}</span></span>
@@ -1576,7 +1576,7 @@ class SoftiesApp {
                 <div style="padding:14px 18px;border-radius:16px;background:var(--blue-50);border:1px solid var(--blue-200);">
                   <strong style="color:var(--blue-600);">☁ Xanh Pastel (Sky Whisper):</strong> Sự tĩnh tại, hít thở sâu và khoảng trời rộng mở trong tâm trí.
                 </div>
-                <div style="padding:14px 18px;border-radius:16px;background:var(--white);border:1px solid var(--border-soft);">
+                <div style="padding:14px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--border-soft);">
                   <strong>🤍 Trắng Sữa (Pure Cotton):</strong> Sự tinh khôi, nguyên bản và lành tính trên từng thớ bông tự nhiên.
                 </div>
                 <div style="padding:14px 18px;border-radius:16px;background:var(--pink-50);border:1px solid var(--pink-200);">
@@ -1586,7 +1586,7 @@ class SoftiesApp {
             </div>
           </div>
 
-          <div style="background:linear-gradient(135deg,var(--blue-50),var(--white),var(--pink-50));border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
+          <div style="background:linear-gradient(135deg,rgba(168,216,250,0.1),var(--surface),rgba(247,199,218,0.1));border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
             <span class="section-script" style="font-size:1.7rem;">Ghé thăm Pop-up của tụi mình</span>
             <h2 style="font-size:1.55rem;margin-bottom:10px;">softies.soul Pop-up — Quận Phú Nhuận, TP. Hồ Chí Minh</h2>
             <p style="color:var(--ink-soft);margin-bottom:22px;">📍 ${BRAND_INFO.atelierAddress} • ☎ ${BRAND_INFO.hotline}</p>
@@ -1609,7 +1609,7 @@ class SoftiesApp {
     if (!this.cart.length && !this.checkoutState.lastOrder) {
       this.appRoot.innerHTML = `
         <section class="section">
-          <div class="container" style="max-width:620px;text-align:center;padding:48px 24px;background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--border-soft);box-shadow:var(--shadow-sm);">
+          <div class="container" style="max-width:620px;text-align:center;padding:48px 24px;background:var(--surface);border-radius:var(--radius-lg);border:1px solid var(--border-soft);box-shadow:var(--shadow-sm);">
             <div style="font-size:3rem;margin-bottom:12px;">☁️</div>
             <h1 class="section-title" style="font-size:1.75rem;">Giỏ hàng của bạn đang trống</h1>
             <p style="color:var(--ink-soft);margin-bottom:24px;">Hãy chọn ít nhất 1 bộ pijama softies.soul trước khi định vị bản đồ và thanh toán nhé.</p>
@@ -2074,7 +2074,7 @@ class SoftiesApp {
     this.appRoot.innerHTML = `
       <section class="section">
         <div class="container" style="max-width:740px;">
-          <div style="background:linear-gradient(145deg,var(--blue-50),var(--white) 48%,var(--pink-50));border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--pink-200);box-shadow:var(--shadow-md);text-align:center;">
+          <div style="background:linear-gradient(145deg,rgba(168,216,250,0.1),var(--surface) 48%,rgba(247,199,218,0.1));border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--pink-200);box-shadow:var(--shadow-md);text-align:center;">
             <div style="width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--blue-500),var(--pink-500));color:#fff;font-size:1.9rem;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:var(--shadow-pink);">✓</div>
             <span class="section-script" style="font-size:1.9rem;">Cảm ơn một linh hồn thật dịu dàng</span>
             <h1 class="section-title" style="font-size:1.95rem;margin-bottom:8px;">Đặt Hàng Thành Công!</h1>
@@ -2082,7 +2082,7 @@ class SoftiesApp {
               Mã đơn hàng của bạn là <strong style="color:var(--pink-600);">#${order.code}</strong>. softies.soul đang gấp gọn chiếc pijama mềm mại và gói hộp quà gửi đến bạn.
             </p>
 
-            <div style="background:var(--white);border-radius:var(--radius-md);padding:22px;text-align:left;border:1px solid var(--border-soft);display:grid;gap:10px;font-size:0.86rem;margin-bottom:22px;">
+            <div style="background:var(--surface-2);border-radius:var(--radius-md);padding:22px;text-align:left;border:1px solid var(--border-soft);display:grid;gap:10px;font-size:0.86rem;margin-bottom:22px;">
               <div><strong>Người nhận:</strong> ${order.customer.name} — ${order.customer.phone}</div>
               <div><strong>Địa chỉ đã ghim:</strong> 📍 ${order.customer.address}</div>
               <div><strong>Thời gian dự kiến:</strong> 🚚 ${order.eta}</div>

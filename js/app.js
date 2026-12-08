@@ -819,12 +819,12 @@ class SoftiesApp {
         <div class="kinetic-track kinetic-track-sub marquee-right">
           <div class="kinetic-group">
             <span>NHỮNG LINH HỒN MỀM MẠI</span><span class="k-dot">✦</span>
-            <span>PASTEL BLUE · WHITE · PINK</span><span class="k-dot">✦</span>
+            <span>HOMEWEAR &amp; SLEEPWEAR</span><span class="k-dot">✦</span>
             <span>NUÔI DƯỠNG TÂM HỒN TỪ TỪNG THỚ VẢI</span><span class="k-dot">✦</span>
           </div>
           <div class="kinetic-group">
             <span>NHỮNG LINH HỒN MỀM MẠI</span><span class="k-dot">✦</span>
-            <span>PASTEL BLUE · WHITE · PINK</span><span class="k-dot">✦</span>
+            <span>HOMEWEAR &amp; SLEEPWEAR</span><span class="k-dot">✦</span>
             <span>NUÔI DƯỠNG TÂM HỒN TỪ TỪNG THỚ VẢI</span><span class="k-dot">✦</span>
           </div>
         </div>
@@ -1586,7 +1586,7 @@ class SoftiesApp {
             </div>
           </div>
 
-          <div style="background:linear-gradient(135deg,rgba(168,216,250,0.1),var(--surface),rgba(247,199,218,0.1));border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
+          <div style="background:#f6f7f6;border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
             <span class="section-script" style="font-size:1.7rem;">Ghé thăm Pop-up của tụi mình</span>
             <h2 style="font-size:1.55rem;margin-bottom:10px;">softies.soul Pop-up — Quận Phú Nhuận, TP. Hồ Chí Minh</h2>
             <p style="color:var(--ink-soft);margin-bottom:22px;">📍 ${BRAND_INFO.atelierAddress} • ☎ ${BRAND_INFO.hotline}</p>
@@ -2074,8 +2074,8 @@ class SoftiesApp {
     this.appRoot.innerHTML = `
       <section class="section">
         <div class="container" style="max-width:740px;">
-          <div style="background:linear-gradient(145deg,rgba(168,216,250,0.1),var(--surface) 48%,rgba(247,199,218,0.1));border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--pink-200);box-shadow:var(--shadow-md);text-align:center;">
-            <div style="width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--blue-500),var(--pink-500));color:#fff;font-size:1.9rem;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:var(--shadow-pink);">✓</div>
+          <div style="background:#f6f7f6;border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--border-soft);box-shadow:var(--shadow-md);text-align:center;">
+            <div style="width:68px;height:68px;border-radius:50%;background:#031a0e;color:#fff;font-size:1.9rem;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:var(--shadow-sm);">✓</div>
             <span class="section-script" style="font-size:1.9rem;">Cảm ơn một linh hồn thật dịu dàng</span>
             <h1 class="section-title" style="font-size:1.95rem;margin-bottom:8px;">Đặt Hàng Thành Công!</h1>
             <p style="color:var(--ink-soft);margin-bottom:24px;">

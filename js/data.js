@@ -117,7 +117,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/blueberry-1.jpg',
     coverPosition: 'center center',
     bannerImage: 'assets/web/instagram/editorial-trio.jpg?v=2',
-    themeBg: '#f6f7f6',
+    themeBg: '#fff9ea',
     bentoSize: 'tall',
   },
   {
@@ -133,7 +133,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/bloom-1.jpg?v=2',
     coverPosition: 'center 30%',
     bannerImage: 'assets/web/instagram/skye-1.jpg?v=2',
-    themeBg: '#f6f7f6',
+    themeBg: '#fff9ea',
     bentoSize: 'wide',
   },
   {
@@ -149,7 +149,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/dove-2-muse.jpg',
     coverPosition: 'center 18%',
     bannerImage: 'assets/web/instagram/dove-1.jpg',
-    themeBg: '#f6f7f6',
+    themeBg: '#fff9ea',
     bentoSize: 'square',
   },
   {
@@ -165,7 +165,7 @@ export const COLLECTIONS = [
     coverImage: 'assets/web/instagram/editorial-giftbox.jpg',
     coverPosition: 'center center',
     bannerImage: 'assets/web/instagram/editorial-xmas-flatlay.jpg',
-    themeBg: '#f6f7f6',
+    themeBg: '#fff9ea',
     bentoSize: 'square',
   },
 ];

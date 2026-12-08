@@ -1586,7 +1586,7 @@ class SoftiesApp {
             </div>
           </div>
 
-          <div style="background:#f6f7f6;border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
+          <div style="background:var(--surface);border-radius:var(--radius-lg);padding:40px 32px;border:1px solid var(--border-soft);text-align:center;">
             <span class="section-script" style="font-size:1.7rem;">Ghé thăm Pop-up của tụi mình</span>
             <h2 style="font-size:1.55rem;margin-bottom:10px;">softies.soul Pop-up — Quận Phú Nhuận, TP. Hồ Chí Minh</h2>
             <p style="color:var(--ink-soft);margin-bottom:22px;">📍 ${BRAND_INFO.atelierAddress} • ☎ ${BRAND_INFO.hotline}</p>
@@ -2074,8 +2074,8 @@ class SoftiesApp {
     this.appRoot.innerHTML = `
       <section class="section">
         <div class="container" style="max-width:740px;">
-          <div style="background:#f6f7f6;border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--border-soft);box-shadow:var(--shadow-md);text-align:center;">
-            <div style="width:68px;height:68px;border-radius:50%;background:#031a0e;color:#fff;font-size:1.9rem;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:var(--shadow-sm);">✓</div>
+          <div style="background:var(--surface);border-radius:var(--radius-lg);padding:42px 34px;border:1.5px solid var(--border-soft);box-shadow:var(--shadow-md);text-align:center;">
+            <div style="width:68px;height:68px;border-radius:50%;background:var(--olive);color:var(--cream);font-size:1.9rem;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:var(--shadow-sm);">✓</div>
             <span class="section-script" style="font-size:1.9rem;">Cảm ơn một linh hồn thật dịu dàng</span>
             <h1 class="section-title" style="font-size:1.95rem;margin-bottom:8px;">Đặt Hàng Thành Công!</h1>
             <p style="color:var(--ink-soft);margin-bottom:24px;">

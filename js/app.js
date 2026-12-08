@@ -117,7 +117,7 @@ class SoftiesApp {
   }
 
   initThemeSwitcher() {
-    const valid = ['olive', 'hunter'];
+    const valid = ['olive', 'hunter', 'atlantic'];
     let initial = document.documentElement.getAttribute('data-theme') || 'olive';
     if (!valid.includes(initial)) initial = 'olive';
     this.applyTheme(initial, false);
@@ -161,11 +161,12 @@ class SoftiesApp {
     }
 
     if (notify) {
-      const label =
-        theme === 'hunter'
-          ? '🌿 Đã chuyển sang bảng màu Hunter Green (#355E3B) & Cream (#FFFDD0)'
-          : '🌿 Đã chuyển sang bảng màu Olive Green (#4D694E) & Beige Cream (#FFF3D5)';
-      this.showToast(label);
+      const labels = {
+        olive: '🌿 Đã chuyển sang bảng màu Olive Green (#4D694E) & Beige Cream (#FFF3D5)',
+        hunter: '🌿 Đã chuyển sang bảng màu Hunter Green (#355E3B) & Cream (#FFFDD0)',
+        atlantic: '🌊 Đã chuyển sang bảng màu Atlantic Depths (#001166) & Aspen Snow (#F0F0E7)',
+      };
+      this.showToast(labels[theme] || labels.olive);
     }
   }
 

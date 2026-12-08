@@ -4019,6 +4019,27 @@ html[data-theme='hunter'] {
   --theme-ink-muted: #5b755f;
 }
 
+/* Option 3: Atlantic Depths (#001166) & Aspen Snow (#F0F0E7) */
+html[data-theme='atlantic'] {
+  --theme-accent: #001166;
+  --theme-accent-dark: #000b47;
+  --theme-accent-rgb: 0, 17, 102;
+  --theme-accent-dark-rgb: 0, 11, 71;
+
+  --theme-bg: #f0f0e7;
+  --theme-bg-rgb: 240, 240, 231;
+  --theme-card: #f8f8f2;
+  --theme-card-rgb: 248, 248, 242;
+  --theme-bg-alt: #e6e6db;
+  --theme-meter-bg: #d9d9cc;
+  --theme-input: #fcfcf9;
+
+  --theme-ink: #001166;
+  --theme-ink-deep-rgb: 0, 11, 71;
+  --theme-ink-soft: #26336e;
+  --theme-ink-muted: #5a648f;
+}
+
 html,
 body {
   background-color: var(--theme-bg);
@@ -4911,6 +4932,10 @@ body::after {
 
 .theme-swatch-hunter {
   background: linear-gradient(135deg, #355e3b 50%, #fffdd0 50%);
+}
+
+.theme-swatch-atlantic {
+  background: linear-gradient(135deg, #001166 50%, #f0f0e7 50%);
 }
 
 @media (max-width: 768px) {

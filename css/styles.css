@@ -4040,6 +4040,27 @@ html[data-theme='atlantic'] {
   --theme-ink-muted: #5a648f;
 }
 
+/* Option 4: Marian Blue (#2B4593) & Parchment (#E6E2C5) */
+html[data-theme='marian'] {
+  --theme-accent: #2b4593;
+  --theme-accent-dark: #1d3170;
+  --theme-accent-rgb: 43, 69, 147;
+  --theme-accent-dark-rgb: 29, 49, 112;
+
+  --theme-bg: #e6e2c5;
+  --theme-bg-rgb: 230, 226, 197;
+  --theme-card: #f2efd9;
+  --theme-card-rgb: 242, 239, 217;
+  --theme-bg-alt: #dcd7b4;
+  --theme-meter-bg: #cfc9a2;
+  --theme-input: #f8f6e8;
+
+  --theme-ink: #1e326e;
+  --theme-ink-deep-rgb: 22, 37, 84;
+  --theme-ink-soft: #364d8f;
+  --theme-ink-muted: #5d6e9e;
+}
+
 html,
 body {
   background-color: var(--theme-bg);
@@ -4876,12 +4897,19 @@ body::after {
   align-items: center;
   gap: 5px;
   padding: 5px;
+  max-width: calc(100vw - 24px);
+  overflow-x: auto;
+  scrollbar-width: none;
   border-radius: 999px;
   background: rgba(var(--theme-card-rgb), 0.95);
   border: 1.5px solid rgba(var(--theme-accent-rgb), 0.3);
   box-shadow: 0 12px 32px rgba(var(--theme-accent-dark-rgb), 0.16);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+}
+
+.theme-switcher::-webkit-scrollbar {
+  display: none;
 }
 
 .theme-opt-btn {
@@ -4938,20 +4966,25 @@ body::after {
   background: linear-gradient(135deg, #001166 50%, #f0f0e7 50%);
 }
 
+.theme-swatch-marian {
+  background: linear-gradient(135deg, #2b4593 50%, #e6e2c5 50%);
+}
+
 @media (max-width: 768px) {
   .theme-switcher {
-    left: 12px;
-    bottom: 14px;
+    left: 10px;
+    bottom: 12px;
     padding: 4px;
-    gap: 4px;
+    gap: 3px;
+    max-width: calc(100vw - 20px);
   }
   .theme-opt-btn {
-    padding: 5px 10px 5px 6px;
-    font-size: 0.7rem;
-    gap: 5px;
+    padding: 5px 8px 5px 5px;
+    font-size: 0.68rem;
+    gap: 4px;
   }
   .theme-swatch-split {
-    width: 16px;
-    height: 16px;
+    width: 15px;
+    height: 15px;
   }
 }

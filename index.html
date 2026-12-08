@@ -15,13 +15,13 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
-  <link rel="stylesheet" href="css/styles.css?v=theme3" />
+  <link rel="stylesheet" href="css/styles.css?v=theme4" />
   <script>
     (function () {
       try {
         var params = new URLSearchParams(window.location.search);
         var t = params.get('theme') || localStorage.getItem('softies_soul_theme_v1') || 'olive';
-        if (t !== 'olive' && t !== 'hunter' && t !== 'atlantic') t = 'olive';
+        if (t !== 'olive' && t !== 'hunter' && t !== 'atlantic' && t !== 'marian') t = 'olive';
         document.documentElement.setAttribute('data-theme', t);
       } catch (e) {}
     })();
@@ -368,11 +368,21 @@
       <span class="theme-swatch-split theme-swatch-atlantic" aria-hidden="true"></span>
       <span>Atlantic</span>
     </button>
+    <button
+      type="button"
+      class="theme-opt-btn"
+      data-set-theme="marian"
+      aria-pressed="false"
+      title="Marian Blue (#2B4593) & Parchment (#E6E2C5)"
+    >
+      <span class="theme-swatch-split theme-swatch-marian" aria-hidden="true"></span>
+      <span>Marian</span>
+    </button>
   </div>
 
   <!-- Toast Notifications -->
   <div class="toast-container" id="toast-container"></div>
 
-  <script type="module" src="js/app.js?v=theme3"></script>
+  <script type="module" src="js/app.js?v=theme4"></script>
 </body>
 </html>
